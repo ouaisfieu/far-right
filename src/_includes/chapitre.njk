@@ -1,0 +1,26 @@
+---
+layout: base.njk
+classe: page-chapitre
+---
+{%- set sommaire = content | toc %}
+<article class="chapitre" data-pagefind-body>
+  <header class="chapitre-tete">
+    <p class="rang" data-pagefind-ignore>Chapitre {{ num }} sur {{ collections.chapitres.length }} · {{ content | minutes }} min de lecture</p>
+    <h1 data-pagefind-meta="title">{{ titre }} <span>{{ sujet }}</span></h1>
+    <p class="constat">{{ constat | mdLigne | safe }}</p>
+  </header>
+  <nav class="mire" aria-label="Sections du chapitre" data-pagefind-ignore>
+    <div class="mire-regle" aria-hidden="true"><i></i></div>
+    <ol>{% for s in sommaire %}<li><a href="#{{ s.id }}">{{ s.titre | safe }}</a></li>{% endfor %}</ol>
+  </nav>
+  <div class="texte">
+    {{ content | safe }}
+    {% include "citer.njk" %}
+  </div>
+</article>
+{%- set prec = collections.chapitres | getPreviousCollectionItem(page) %}
+{%- set suiv = collections.chapitres | getNextCollectionItem(page) %}
+<nav class="suite" aria-label="Chapitres voisins">
+  {% if prec %}<a href="{{ prec.url }}" rel="prev"><small>Chapitre {{ prec.data.num }}</small>{{ prec.data.titre }}</a>{% else %}<span></span>{% endif %}
+  {% if suiv %}<a href="{{ suiv.url }}" rel="next"><small>Chapitre {{ suiv.data.num }}</small>{{ suiv.data.titre }}</a>{% endif %}
+</nav>

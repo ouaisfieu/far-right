@@ -1,0 +1,21 @@
+{
+  "name": "maregraphe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atlas critique de l'extrême droite dans le monde : site statique, sourcé et vérifiable",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy && pagefind --site _site --silent",
+    "import:populist": "node scripts/import-populist.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "markdown-it-anchor": "^10.1.1",
+    "pagefind": "^1.6.0"
+  }
+}

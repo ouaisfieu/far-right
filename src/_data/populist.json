@@ -1,0 +1,5833 @@
+{
+ "version": "4.0",
+ "europe": [
+  [
+   1993,
+   6.6
+  ],
+  [
+   1994,
+   5.1
+  ],
+  [
+   1995,
+   5.2
+  ],
+  [
+   1996,
+   6.2
+  ],
+  [
+   1997,
+   5.7
+  ],
+  [
+   1998,
+   5.7
+  ],
+  [
+   1999,
+   5.9
+  ],
+  [
+   2000,
+   6.2
+  ],
+  [
+   2001,
+   7.4
+  ],
+  [
+   2002,
+   6.3
+  ],
+  [
+   2003,
+   6.2
+  ],
+  [
+   2004,
+   5.9
+  ],
+  [
+   2005,
+   6.3
+  ],
+  [
+   2006,
+   6.7
+  ],
+  [
+   2007,
+   5.2
+  ],
+  [
+   2008,
+   4.4
+  ],
+  [
+   2009,
+   4.5
+  ],
+  [
+   2010,
+   6.1
+  ],
+  [
+   2011,
+   6
+  ],
+  [
+   2012,
+   7.2
+  ],
+  [
+   2013,
+   6.7
+  ],
+  [
+   2014,
+   6.6
+  ],
+  [
+   2015,
+   10.8
+  ],
+  [
+   2016,
+   11.1
+  ],
+  [
+   2017,
+   12
+  ],
+  [
+   2018,
+   14
+  ],
+  [
+   2019,
+   15.9
+  ],
+  [
+   2020,
+   16.2
+  ],
+  [
+   2021,
+   15.8
+  ],
+  [
+   2022,
+   18.5
+  ],
+  [
+   2023,
+   18.1
+  ],
+  [
+   2024,
+   21.8
+  ],
+  [
+   2025,
+   23.5
+  ],
+  [
+   2026,
+   23.2
+  ]
+ ],
+ "pays": {
+  "AUT": {
+   "code": "AUT",
+   "nom": "Austria",
+   "serie": [
+    [
+     1993,
+     16.6
+    ],
+    [
+     1994,
+     22.5
+    ],
+    [
+     1995,
+     21.9
+    ],
+    [
+     1996,
+     21.9
+    ],
+    [
+     1997,
+     21.9
+    ],
+    [
+     1998,
+     21.9
+    ],
+    [
+     1999,
+     26.9
+    ],
+    [
+     2000,
+     26.9
+    ],
+    [
+     2001,
+     26.9
+    ],
+    [
+     2002,
+     10
+    ],
+    [
+     2003,
+     10
+    ],
+    [
+     2004,
+     10
+    ],
+    [
+     2005,
+     10
+    ],
+    [
+     2006,
+     15.1
+    ],
+    [
+     2007,
+     15.1
+    ],
+    [
+     2008,
+     28.2
+    ],
+    [
+     2009,
+     28.2
+    ],
+    [
+     2010,
+     28.2
+    ],
+    [
+     2011,
+     28.2
+    ],
+    [
+     2012,
+     28.2
+    ],
+    [
+     2013,
+     20.5
+    ],
+    [
+     2014,
+     20.5
+    ],
+    [
+     2015,
+     20.5
+    ],
+    [
+     2016,
+     20.5
+    ],
+    [
+     2017,
+     26
+    ],
+    [
+     2018,
+     26
+    ],
+    [
+     2019,
+     16.2
+    ],
+    [
+     2020,
+     16.2
+    ],
+    [
+     2021,
+     16.2
+    ],
+    [
+     2022,
+     16.2
+    ],
+    [
+     2023,
+     16.2
+    ],
+    [
+     2024,
+     28.8
+    ],
+    [
+     2025,
+     28.8
+    ],
+    [
+     2026,
+     28.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "FPÖ",
+     "nom": "Freiheitliche Partei Österreichs",
+     "anglais": "Freedom Party of Austria",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.017173771221322957
+  },
+  "BEL": {
+   "code": "BEL",
+   "nom": "Belgium",
+   "serie": [
+    [
+     1993,
+     7.6
+    ],
+    [
+     1994,
+     7.6
+    ],
+    [
+     1995,
+     10.1
+    ],
+    [
+     1996,
+     10.1
+    ],
+    [
+     1997,
+     10.1
+    ],
+    [
+     1998,
+     10.1
+    ],
+    [
+     1999,
+     11.3
+    ],
+    [
+     2000,
+     11.3
+    ],
+    [
+     2001,
+     11.3
+    ],
+    [
+     2002,
+     11.3
+    ],
+    [
+     2003,
+     13.6
+    ],
+    [
+     2004,
+     13.6
+    ],
+    [
+     2005,
+     13.6
+    ],
+    [
+     2006,
+     13.6
+    ],
+    [
+     2007,
+     14
+    ],
+    [
+     2008,
+     14
+    ],
+    [
+     2009,
+     14
+    ],
+    [
+     2010,
+     9.1
+    ],
+    [
+     2011,
+     9.1
+    ],
+    [
+     2012,
+     9.1
+    ],
+    [
+     2013,
+     9.1
+    ],
+    [
+     2014,
+     5.2
+    ],
+    [
+     2015,
+     5.2
+    ],
+    [
+     2016,
+     5.2
+    ],
+    [
+     2017,
+     5.2
+    ],
+    [
+     2018,
+     5.2
+    ],
+    [
+     2019,
+     13.1
+    ],
+    [
+     2020,
+     13.1
+    ],
+    [
+     2021,
+     13.1
+    ],
+    [
+     2022,
+     13.1
+    ],
+    [
+     2023,
+     13.1
+    ],
+    [
+     2024,
+     13.8
+    ],
+    [
+     2025,
+     13.8
+    ],
+    [
+     2026,
+     13.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "FN",
+     "nom": "Front National",
+     "anglais": "National Front",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PP",
+     "nom": "Parti populaire",
+     "anglais": "People's Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "VB",
+     "nom": "Vlaams Belang",
+     "anglais": "Flemish Interest",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "N-VA",
+     "nom": "Nieuw-Vlaamse Alliantie",
+     "anglais": "New Flemish Alliance",
+     "depuis": 2019,
+     "jusque": 2025,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.02218974227045691
+  },
+  "BGR": {
+   "code": "BGR",
+   "nom": "Bulgaria",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     8.1
+    ],
+    [
+     2006,
+     8.1
+    ],
+    [
+     2007,
+     8.1
+    ],
+    [
+     2008,
+     8.1
+    ],
+    [
+     2009,
+     13.5
+    ],
+    [
+     2010,
+     13.5
+    ],
+    [
+     2011,
+     13.5
+    ],
+    [
+     2012,
+     13.5
+    ],
+    [
+     2013,
+     14.6
+    ],
+    [
+     2014,
+     11.8
+    ],
+    [
+     2015,
+     11.8
+    ],
+    [
+     2016,
+     11.8
+    ],
+    [
+     2017,
+     14.7
+    ],
+    [
+     2018,
+     14.7
+    ],
+    [
+     2019,
+     14.7
+    ],
+    [
+     2020,
+     14.7
+    ],
+    [
+     2021,
+     5.9
+    ],
+    [
+     2022,
+     10.2
+    ],
+    [
+     2023,
+     13.6
+    ],
+    [
+     2024,
+     18.2
+    ],
+    [
+     2025,
+     18.2
+    ],
+    [
+     2026,
+     7.5
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "Ataka",
+     "nom": "Ataka",
+     "anglais": "Attack",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "BBT",
+     "nom": "Prezaredi Bulgariya",
+     "anglais": "Bulgaria Uncensored",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "NFSB",
+     "nom": "Natsionalen Front za Spasenie na Balgariya",
+     "anglais": "National Front for the Salvation of Bulgaria",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "RZS",
+     "nom": "Red, Zakonnost i Spravedlivost",
+     "anglais": "Order, Law and Justice",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "VMRO",
+     "nom": "Balgarsko Natsionalno Dvizhenie",
+     "anglais": "Bulgarian National Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Volya",
+     "nom": "Volya",
+     "anglais": "Will",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Vazrazhdane",
+     "nom": "Vazrazhdane",
+     "anglais": "Revival",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "BSP",
+     "nom": "Balgarska Sotsialisticheska Partiya",
+     "anglais": "Bulgarian Socialist Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "Velichie",
+     "nom": "Velichie",
+     "anglais": "Greatness",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "MECh",
+     "nom": "MECh",
+     "anglais": "Morality, Unity, Honour",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "BV",
+     "nom": "Bulgarski Vazhod",
+     "anglais": "Bulgarian Rise",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    }
+   ],
+   "poids": 0.012053138761246791
+  },
+  "HRV": {
+   "code": "HRV",
+   "nom": "Croatia",
+   "serie": [
+    [
+     1993,
+     51.8
+    ],
+    [
+     1994,
+     51.8
+    ],
+    [
+     1995,
+     50.2
+    ],
+    [
+     1996,
+     50.2
+    ],
+    [
+     1997,
+     50.2
+    ],
+    [
+     1998,
+     50.2
+    ],
+    [
+     1999,
+     50.2
+    ],
+    [
+     2000,
+     29.7
+    ],
+    [
+     2001,
+     29.7
+    ],
+    [
+     2002,
+     29.7
+    ],
+    [
+     2003,
+     6.5
+    ],
+    [
+     2004,
+     6.5
+    ],
+    [
+     2005,
+     6.5
+    ],
+    [
+     2006,
+     6.5
+    ],
+    [
+     2007,
+     3.4
+    ],
+    [
+     2008,
+     3.4
+    ],
+    [
+     2009,
+     3.4
+    ],
+    [
+     2010,
+     3.4
+    ],
+    [
+     2011,
+     3
+    ],
+    [
+     2012,
+     3
+    ],
+    [
+     2013,
+     3
+    ],
+    [
+     2014,
+     3
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     18.3
+    ],
+    [
+     2021,
+     18.3
+    ],
+    [
+     2022,
+     18.3
+    ],
+    [
+     2023,
+     18.3
+    ],
+    [
+     2024,
+     17.6
+    ],
+    [
+     2025,
+     17.6
+    ],
+    [
+     2026,
+     17.6
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "HCSP",
+     "nom": "Hrvatska Cista Stranka Prava",
+     "anglais": "Croatian Pure Party of Rights",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "HSP",
+     "nom": "Hrvatska Stranka Prava",
+     "anglais": "Croatian Party of Rights",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "HSP AS",
+     "nom": "Hrvatska Stranka Prava Dr. Ante Starcevic",
+     "anglais": "Croatian Party of Rights Dr. Ante Starčević",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "HDSSB",
+     "nom": "Hrvatski demokratski savez Slavonije i Baranje",
+     "anglais": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "Hrast",
+     "nom": "Hrvatski rast",
+     "anglais": "Croatian Growth",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Most",
+     "nom": "Most",
+     "anglais": "Bridge",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "DP",
+     "nom": "Domovinski Pokret",
+     "anglais": "Homeland Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "HS",
+     "nom": "Hrvatski Suverenisti",
+     "anglais": "Croatian Sovereigntists",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "BzH",
+     "nom": "Blok za Hrvatsku",
+     "anglais": "Bloc for Croatia",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "HKS",
+     "nom": "Hrvatska Konzervativna Stranka",
+     "anglais": "Croatian Conservative Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "HDZ",
+     "nom": "Hrvatska Demokratska Zajednica",
+     "anglais": "Croatian Democratic Union",
+     "depuis": null,
+     "jusque": 2000,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "DOMiNO",
+     "nom": "Dom i Nacionalno Okupljanje",
+     "anglais": "Home and National Rally",
+     "depuis": null,
+     "jusque": 2000,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "PiP",
+     "nom": "Pravo i Pravda",
+     "anglais": "Law and Justice",
+     "depuis": null,
+     "jusque": 2000,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.007234404501542803
+  },
+  "CYP": {
+   "code": "CYP",
+   "nom": "Cyprus",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     1.7
+    ],
+    [
+     1997,
+     1.7
+    ],
+    [
+     1998,
+     1.7
+    ],
+    [
+     1999,
+     1.7
+    ],
+    [
+     2000,
+     1.7
+    ],
+    [
+     2001,
+     3
+    ],
+    [
+     2002,
+     3
+    ],
+    [
+     2003,
+     3
+    ],
+    [
+     2004,
+     3
+    ],
+    [
+     2005,
+     3
+    ],
+    [
+     2006,
+     5.8
+    ],
+    [
+     2007,
+     5.8
+    ],
+    [
+     2008,
+     5.8
+    ],
+    [
+     2009,
+     5.8
+    ],
+    [
+     2010,
+     5.8
+    ],
+    [
+     2011,
+     5
+    ],
+    [
+     2012,
+     5
+    ],
+    [
+     2013,
+     5
+    ],
+    [
+     2014,
+     5
+    ],
+    [
+     2015,
+     5
+    ],
+    [
+     2016,
+     3.7
+    ],
+    [
+     2017,
+     3.7
+    ],
+    [
+     2018,
+     3.7
+    ],
+    [
+     2019,
+     3.7
+    ],
+    [
+     2020,
+     3.7
+    ],
+    [
+     2021,
+     6.8
+    ],
+    [
+     2022,
+     6.8
+    ],
+    [
+     2023,
+     6.8
+    ],
+    [
+     2024,
+     6.8
+    ],
+    [
+     2025,
+     6.8
+    ],
+    [
+     2026,
+     6.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "ELAM",
+     "nom": "Ethniko Laiko Metopo",
+     "anglais": "National Popular Front",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "EVROKO",
+     "nom": "EVROKO",
+     "anglais": "European Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Hunters",
+     "nom": "Movement of Hunters",
+     "anglais": "Movement of Hunters",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "NH",
+     "nom": "New Horizons",
+     "anglais": "New Horizons",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Allilegii",
+     "nom": "Allilegii",
+     "anglais": "Solidarity",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    }
+   ],
+   "poids": 0.002541607111676727
+  },
+  "CZE": {
+   "code": "CZE",
+   "nom": "Czech Republic",
+   "serie": [
+    [
+     1993,
+     6
+    ],
+    [
+     1994,
+     6
+    ],
+    [
+     1995,
+     6
+    ],
+    [
+     1996,
+     8
+    ],
+    [
+     1997,
+     8
+    ],
+    [
+     1998,
+     3.9
+    ],
+    [
+     1999,
+     3.9
+    ],
+    [
+     2000,
+     3.9
+    ],
+    [
+     2001,
+     3.9
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     6.9
+    ],
+    [
+     2014,
+     6.9
+    ],
+    [
+     2015,
+     6.9
+    ],
+    [
+     2016,
+     6.9
+    ],
+    [
+     2017,
+     10.6
+    ],
+    [
+     2018,
+     10.6
+    ],
+    [
+     2019,
+     10.6
+    ],
+    [
+     2020,
+     10.6
+    ],
+    [
+     2021,
+     10.9
+    ],
+    [
+     2022,
+     10.9
+    ],
+    [
+     2023,
+     10.9
+    ],
+    [
+     2024,
+     10.9
+    ],
+    [
+     2025,
+     7.8
+    ],
+    [
+     2026,
+     7.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "SPR-RSC",
+     "nom": "Sdruzení pro republiku – Republikánská strana Ceskoslovenska",
+     "anglais": "Rally for the Republic - Republican Party of Czechoslovakia",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "SPD",
+     "nom": "Svoboda a prímá demokracie",
+     "anglais": "Freedom and Direct Democracy",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Usvit",
+     "nom": "Úsvit",
+     "anglais": "Dawn",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "VB",
+     "nom": "Volný Blok",
+     "anglais": "Free Bloc",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "AUTO",
+     "nom": "Motoristé Sobe",
+     "anglais": "Motorists for Themselves",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.020405406769605894
+  },
+  "DNK": {
+   "code": "DNK",
+   "nom": "Denmark",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     7.4
+    ],
+    [
+     1999,
+     7.4
+    ],
+    [
+     2000,
+     7.4
+    ],
+    [
+     2001,
+     12
+    ],
+    [
+     2002,
+     12
+    ],
+    [
+     2003,
+     12
+    ],
+    [
+     2004,
+     12
+    ],
+    [
+     2005,
+     13.3
+    ],
+    [
+     2006,
+     13.3
+    ],
+    [
+     2007,
+     13.9
+    ],
+    [
+     2008,
+     13.9
+    ],
+    [
+     2009,
+     13.9
+    ],
+    [
+     2010,
+     13.9
+    ],
+    [
+     2011,
+     12.3
+    ],
+    [
+     2012,
+     12.3
+    ],
+    [
+     2013,
+     12.3
+    ],
+    [
+     2014,
+     12.3
+    ],
+    [
+     2015,
+     21.1
+    ],
+    [
+     2016,
+     21.1
+    ],
+    [
+     2017,
+     21.1
+    ],
+    [
+     2018,
+     21.1
+    ],
+    [
+     2019,
+     11.1
+    ],
+    [
+     2020,
+     11.1
+    ],
+    [
+     2021,
+     11.1
+    ],
+    [
+     2022,
+     6.3
+    ],
+    [
+     2023,
+     6.3
+    ],
+    [
+     2024,
+     6.3
+    ],
+    [
+     2025,
+     6.3
+    ],
+    [
+     2026,
+     17
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "DF",
+     "nom": "Dansk Folkeparti",
+     "anglais": "Danish People's Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "NB",
+     "nom": "Nye Borgerlige",
+     "anglais": "The New Right",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "BP",
+     "nom": "Borgernes Parti",
+     "anglais": "Citizens' Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "DD",
+     "nom": "Danmarksdemokraterne",
+     "anglais": "Denmark Democrats",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.011184102692691874
+  },
+  "EST": {
+   "code": "EST",
+   "nom": "Estonia",
+   "serie": [
+    [
+     1993,
+     15.7
+    ],
+    [
+     1994,
+     15.7
+    ],
+    [
+     1995,
+     3.6
+    ],
+    [
+     1996,
+     3.6
+    ],
+    [
+     1997,
+     3.6
+    ],
+    [
+     1998,
+     3.6
+    ],
+    [
+     1999,
+     7.3
+    ],
+    [
+     2000,
+     7.3
+    ],
+    [
+     2001,
+     7.3
+    ],
+    [
+     2002,
+     7.3
+    ],
+    [
+     2003,
+     13
+    ],
+    [
+     2004,
+     13
+    ],
+    [
+     2005,
+     13
+    ],
+    [
+     2006,
+     13
+    ],
+    [
+     2007,
+     7.1
+    ],
+    [
+     2008,
+     7.1
+    ],
+    [
+     2009,
+     7.1
+    ],
+    [
+     2010,
+     7.1
+    ],
+    [
+     2011,
+     2.1
+    ],
+    [
+     2012,
+     2.1
+    ],
+    [
+     2013,
+     2.1
+    ],
+    [
+     2014,
+     2.1
+    ],
+    [
+     2015,
+     8.2
+    ],
+    [
+     2016,
+     8.2
+    ],
+    [
+     2017,
+     8.2
+    ],
+    [
+     2018,
+     8.2
+    ],
+    [
+     2019,
+     17.8
+    ],
+    [
+     2020,
+     17.8
+    ],
+    [
+     2021,
+     17.8
+    ],
+    [
+     2022,
+     17.8
+    ],
+    [
+     2023,
+     16.1
+    ],
+    [
+     2024,
+     16.1
+    ],
+    [
+     2025,
+     16.1
+    ],
+    [
+     2026,
+     16.1
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "EKo",
+     "nom": "Eesti Kodanik",
+     "anglais": "Estonian Citizens",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "EKRE",
+     "nom": "Eesti Konservatiivne Rahvaerakond",
+     "anglais": "Conservative People’s Party of Estonia",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "ERSP",
+     "nom": "Eesti Rahvusliku Sõltumatuse Partei",
+     "anglais": "Estonian National Independence Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.002567914207245293
+  },
+  "FIN": {
+   "code": "FIN",
+   "nom": "Finland",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     17.5
+    ],
+    [
+     2020,
+     17.5
+    ],
+    [
+     2021,
+     17.5
+    ],
+    [
+     2022,
+     17.5
+    ],
+    [
+     2023,
+     20.1
+    ],
+    [
+     2024,
+     20.1
+    ],
+    [
+     2025,
+     20.1
+    ],
+    [
+     2026,
+     20.1
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "PS",
+     "nom": "Suomen Maaseudun Puolue | Perussuomalaiset",
+     "anglais": "Finns Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.010515935398238559
+  },
+  "FRA": {
+   "code": "FRA",
+   "nom": "France",
+   "serie": [
+    [
+     1993,
+     12.4
+    ],
+    [
+     1994,
+     12.4
+    ],
+    [
+     1995,
+     12.4
+    ],
+    [
+     1996,
+     12.4
+    ],
+    [
+     1997,
+     15
+    ],
+    [
+     1998,
+     15
+    ],
+    [
+     1999,
+     15
+    ],
+    [
+     2000,
+     15
+    ],
+    [
+     2001,
+     15
+    ],
+    [
+     2002,
+     11.3
+    ],
+    [
+     2003,
+     11.3
+    ],
+    [
+     2004,
+     11.3
+    ],
+    [
+     2005,
+     11.3
+    ],
+    [
+     2006,
+     11.3
+    ],
+    [
+     2007,
+     4.3
+    ],
+    [
+     2008,
+     4.3
+    ],
+    [
+     2009,
+     4.3
+    ],
+    [
+     2010,
+     4.3
+    ],
+    [
+     2011,
+     4.3
+    ],
+    [
+     2012,
+     13.6
+    ],
+    [
+     2013,
+     13.6
+    ],
+    [
+     2014,
+     13.6
+    ],
+    [
+     2015,
+     13.6
+    ],
+    [
+     2016,
+     13.6
+    ],
+    [
+     2017,
+     13.2
+    ],
+    [
+     2018,
+     13.2
+    ],
+    [
+     2019,
+     13.2
+    ],
+    [
+     2020,
+     13.2
+    ],
+    [
+     2021,
+     13.2
+    ],
+    [
+     2022,
+     22.9
+    ],
+    [
+     2023,
+     22.9
+    ],
+    [
+     2024,
+     29.3
+    ],
+    [
+     2025,
+     29.3
+    ],
+    [
+     2026,
+     29.3
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "DLR / DLF",
+     "nom": "Debout la république | Debout la France",
+     "anglais": "Republic Arise | France Arise",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "FN / RN",
+     "nom": "Front National / Rassemblement National",
+     "anglais": "National Front / Rally",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "MPF",
+     "nom": "Mouvement pour la France",
+     "anglais": "Movement for France",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "RPF",
+     "nom": "Rassemblement pour la France",
+     "anglais": "Rally for France",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "Reconquete",
+     "nom": "Reconquete",
+     "anglais": "Reconquest",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "UDR",
+     "nom": "Union des droites pour la République",
+     "anglais": "Union of the Right for the Republic",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "LR",
+     "nom": "Les Républicains",
+     "anglais": "The Republicans",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.12827333998536036
+  },
+  "DEU": {
+   "code": "DEU",
+   "nom": "Germany",
+   "serie": [
+    [
+     1993,
+     2.1
+    ],
+    [
+     1994,
+     1.9
+    ],
+    [
+     1995,
+     1.9
+    ],
+    [
+     1996,
+     1.9
+    ],
+    [
+     1997,
+     1.9
+    ],
+    [
+     1998,
+     1.8
+    ],
+    [
+     1999,
+     1.8
+    ],
+    [
+     2000,
+     1.8
+    ],
+    [
+     2001,
+     1.8
+    ],
+    [
+     2002,
+     0.6
+    ],
+    [
+     2003,
+     0.6
+    ],
+    [
+     2004,
+     0.6
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     12.6
+    ],
+    [
+     2018,
+     12.6
+    ],
+    [
+     2019,
+     12.6
+    ],
+    [
+     2020,
+     12.6
+    ],
+    [
+     2021,
+     10.3
+    ],
+    [
+     2022,
+     10.3
+    ],
+    [
+     2023,
+     10.3
+    ],
+    [
+     2024,
+     10.3
+    ],
+    [
+     2025,
+     20.8
+    ],
+    [
+     2026,
+     20.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "AfD",
+     "nom": "Alternative für Deutschland",
+     "anglais": "Alternative for Germany",
+     "depuis": 2015,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Republikaner",
+     "nom": "Republikaner",
+     "anglais": "Republicans",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.15627562370097722
+  },
+  "GRC": {
+   "code": "GRC",
+   "nom": "Greece",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     2.2
+    ],
+    [
+     2005,
+     2.2
+    ],
+    [
+     2006,
+     2.2
+    ],
+    [
+     2007,
+     3.8
+    ],
+    [
+     2008,
+     3.8
+    ],
+    [
+     2009,
+     5.6
+    ],
+    [
+     2010,
+     5.6
+    ],
+    [
+     2011,
+     5.6
+    ],
+    [
+     2012,
+     16
+    ],
+    [
+     2013,
+     16
+    ],
+    [
+     2014,
+     16
+    ],
+    [
+     2015,
+     10.7
+    ],
+    [
+     2016,
+     10.7
+    ],
+    [
+     2017,
+     10.7
+    ],
+    [
+     2018,
+     10.7
+    ],
+    [
+     2019,
+     6.6
+    ],
+    [
+     2020,
+     6.6
+    ],
+    [
+     2021,
+     6.6
+    ],
+    [
+     2022,
+     6.6
+    ],
+    [
+     2023,
+     12.8
+    ],
+    [
+     2024,
+     12.8
+    ],
+    [
+     2025,
+     12.8
+    ],
+    [
+     2026,
+     12.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "ANEL",
+     "nom": "Anexartitoi Ellines",
+     "anglais": "Independent Greeks",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "EL",
+     "nom": "Elliniki Lisi",
+     "anglais": "Greek Solution",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "LAOS",
+     "nom": "Laïkós Orthódoxos Synagermós",
+     "anglais": "Popular Orthodox Rally",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "GD",
+     "nom": "Laikos Syndesmos – Chrysi Avgi",
+     "anglais": "Golden Dawn",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "POLAN",
+     "nom": "Politiki Anixi",
+     "anglais": "Political Spring",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "NIKI",
+     "nom": "Δημοκρατικό Πατριωτικό Κίνημα \"\"ΝΙΚΗ\"\"",
+     "anglais": "Democratic Patriotic Movement NIKI",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Spartans",
+     "nom": "Σπαρτιάτες",
+     "anglais": "Spartans",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.019470008858506044
+  },
+  "HUN": {
+   "code": "HUN",
+   "nom": "Hungary",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     1.6
+    ],
+    [
+     1995,
+     1.6
+    ],
+    [
+     1996,
+     1.6
+    ],
+    [
+     1997,
+     1.6
+    ],
+    [
+     1998,
+     5.5
+    ],
+    [
+     1999,
+     5.5
+    ],
+    [
+     2000,
+     5.5
+    ],
+    [
+     2001,
+     5.5
+    ],
+    [
+     2002,
+     4.4
+    ],
+    [
+     2003,
+     4.4
+    ],
+    [
+     2004,
+     4.4
+    ],
+    [
+     2005,
+     4.4
+    ],
+    [
+     2006,
+     2.2
+    ],
+    [
+     2007,
+     2.2
+    ],
+    [
+     2008,
+     2.2
+    ],
+    [
+     2009,
+     2.2
+    ],
+    [
+     2010,
+     69.4
+    ],
+    [
+     2011,
+     69.4
+    ],
+    [
+     2012,
+     69.4
+    ],
+    [
+     2013,
+     69.4
+    ],
+    [
+     2014,
+     65.1
+    ],
+    [
+     2015,
+     65.1
+    ],
+    [
+     2016,
+     65.1
+    ],
+    [
+     2017,
+     65.1
+    ],
+    [
+     2018,
+     68.3
+    ],
+    [
+     2019,
+     68.3
+    ],
+    [
+     2020,
+     68.3
+    ],
+    [
+     2021,
+     68.3
+    ],
+    [
+     2022,
+     60
+    ],
+    [
+     2023,
+     60
+    ],
+    [
+     2024,
+     60
+    ],
+    [
+     2025,
+     60
+    ],
+    [
+     2026,
+     44.2
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "Fidesz",
+     "nom": "Fidesz",
+     "anglais": "Fidesz",
+     "depuis": 2010,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Jobbik",
+     "nom": "Jobbik Magyarországért Mozgalom",
+     "anglais": "Movement for a Better Hungary",
+     "depuis": null,
+     "jusque": 2018,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "MIÉP",
+     "nom": "Magyar Igazság és Élet Pártja",
+     "anglais": "Hungarian Justice and Life Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "MHM",
+     "nom": "Mi Hazánk Mozgalom",
+     "anglais": "Our Homeland Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "FKgP",
+     "nom": "Független Kisgazdapárt",
+     "anglais": "Independent Smallholders’ Party",
+     "depuis": 2019,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.01789246445606665
+  },
+  "ISL": {
+   "code": "ISL",
+   "nom": "Iceland",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     0
+    ],
+    [
+     2021,
+     0
+    ],
+    [
+     2022,
+     0
+    ],
+    [
+     2023,
+     0
+    ],
+    [
+     2024,
+     0
+    ],
+    [
+     2025,
+     0
+    ],
+    [
+     2026,
+     0
+    ]
+   ],
+   "partis": [],
+   "poids": 0.0007232271342075688
+  },
+  "IRL": {
+   "code": "IRL",
+   "nom": "Ireland",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     0
+    ],
+    [
+     2021,
+     0
+    ],
+    [
+     2022,
+     0
+    ],
+    [
+     2023,
+     0
+    ],
+    [
+     2024,
+     0
+    ],
+    [
+     2025,
+     0
+    ],
+    [
+     2026,
+     0
+    ]
+   ],
+   "partis": [],
+   "poids": 0.010096561860581357
+  },
+  "ITA": {
+   "code": "ITA",
+   "nom": "Italy",
+   "serie": [
+    [
+     1993,
+     14.1
+    ],
+    [
+     1994,
+     0.2
+    ],
+    [
+     1995,
+     0.2
+    ],
+    [
+     1996,
+     10.3
+    ],
+    [
+     1997,
+     10.3
+    ],
+    [
+     1998,
+     10.3
+    ],
+    [
+     1999,
+     10.3
+    ],
+    [
+     2000,
+     10.3
+    ],
+    [
+     2001,
+     16
+    ],
+    [
+     2002,
+     16
+    ],
+    [
+     2003,
+     16
+    ],
+    [
+     2004,
+     16
+    ],
+    [
+     2005,
+     16
+    ],
+    [
+     2006,
+     16.5
+    ],
+    [
+     2007,
+     16.5
+    ],
+    [
+     2008,
+     10.8
+    ],
+    [
+     2009,
+     10.8
+    ],
+    [
+     2010,
+     10.8
+    ],
+    [
+     2011,
+     10.8
+    ],
+    [
+     2012,
+     10.8
+    ],
+    [
+     2013,
+     6.1
+    ],
+    [
+     2014,
+     6.1
+    ],
+    [
+     2015,
+     6.1
+    ],
+    [
+     2016,
+     6.1
+    ],
+    [
+     2017,
+     6.1
+    ],
+    [
+     2018,
+     21.7
+    ],
+    [
+     2019,
+     21.7
+    ],
+    [
+     2020,
+     21.7
+    ],
+    [
+     2021,
+     21.7
+    ],
+    [
+     2022,
+     34.8
+    ],
+    [
+     2023,
+     34.8
+    ],
+    [
+     2024,
+     34.8
+    ],
+    [
+     2025,
+     34.8
+    ],
+    [
+     2026,
+     34.8
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "MSFT",
+     "nom": "Movimento Sociale Fiamma Tricolore",
+     "anglais": "Social Movement Tricolour Flame",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "FdI",
+     "nom": "Fratelli d'Italia",
+     "anglais": "Brothers of Italy",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Lega",
+     "nom": "Lega (Nord)",
+     "anglais": "(Northern) League",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "LAM",
+     "nom": "Lega d'Azione Meridionale",
+     "anglais": "Southern Action League",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "MSI-DN",
+     "nom": "Movimento Sociale Italiano- Destra Nazionale",
+     "anglais": "Italian Social Movement- National Right",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "AN",
+     "nom": "Alleanza Nazionale",
+     "anglais": "National Alliance",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "LD-FT",
+     "nom": "La Destra - Fiamma Tricolore",
+     "anglais": "The Right - Tricolor Flame",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.11031185846456996
+  },
+  "LVA": {
+   "code": "LVA",
+   "nom": "Latvia",
+   "serie": [
+    [
+     1993,
+     5.4
+    ],
+    [
+     1994,
+     5.4
+    ],
+    [
+     1995,
+     26.8
+    ],
+    [
+     1996,
+     26.8
+    ],
+    [
+     1997,
+     26.8
+    ],
+    [
+     1998,
+     16.4
+    ],
+    [
+     1999,
+     16.4
+    ],
+    [
+     2000,
+     16.4
+    ],
+    [
+     2001,
+     16.4
+    ],
+    [
+     2002,
+     5.4
+    ],
+    [
+     2003,
+     5.4
+    ],
+    [
+     2004,
+     5.4
+    ],
+    [
+     2005,
+     5.4
+    ],
+    [
+     2006,
+     6.9
+    ],
+    [
+     2007,
+     6.9
+    ],
+    [
+     2008,
+     6.9
+    ],
+    [
+     2009,
+     6.9
+    ],
+    [
+     2010,
+     7.8
+    ],
+    [
+     2011,
+     13.9
+    ],
+    [
+     2012,
+     13.9
+    ],
+    [
+     2013,
+     13.9
+    ],
+    [
+     2014,
+     16.6
+    ],
+    [
+     2015,
+     16.6
+    ],
+    [
+     2016,
+     16.6
+    ],
+    [
+     2017,
+     16.6
+    ],
+    [
+     2018,
+     11.1
+    ],
+    [
+     2019,
+     11.1
+    ],
+    [
+     2020,
+     11.1
+    ],
+    [
+     2021,
+     11.1
+    ],
+    [
+     2022,
+     9.3
+    ],
+    [
+     2023,
+     9.3
+    ],
+    [
+     2024,
+     9.3
+    ],
+    [
+     2025,
+     9.3
+    ],
+    [
+     2026,
+     9.3
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "TB / LNNK",
+     "nom": "Tevzemei un Brivibai / LNNK",
+     "anglais": "For Fatherland and Freedom",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "NA",
+     "nom": "Nacionālā Apvienība",
+     "anglais": "National Alliance",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "TKL",
+     "nom": "Tautas Kustība “Latvijai” (Zīgerista Partija)",
+     "anglais": "People’s Movement for Latvia (Siegerist Party)",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.003491877260885899
+  },
+  "LTU": {
+   "code": "LTU",
+   "nom": "Lithuania",
+   "serie": [
+    [
+     1993,
+     5.5
+    ],
+    [
+     1994,
+     5.5
+    ],
+    [
+     1995,
+     5.5
+    ],
+    [
+     1996,
+     4
+    ],
+    [
+     1997,
+     4
+    ],
+    [
+     1998,
+     4
+    ],
+    [
+     1999,
+     4
+    ],
+    [
+     2000,
+     1.2
+    ],
+    [
+     2001,
+     1.2
+    ],
+    [
+     2002,
+     1.2
+    ],
+    [
+     2003,
+     1.2
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     1.8
+    ],
+    [
+     2009,
+     1.8
+    ],
+    [
+     2010,
+     1.8
+    ],
+    [
+     2011,
+     1.8
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     2.2
+    ],
+    [
+     2017,
+     2.2
+    ],
+    [
+     2018,
+     2.2
+    ],
+    [
+     2019,
+     2.2
+    ],
+    [
+     2020,
+     2.1
+    ],
+    [
+     2021,
+     2.1
+    ],
+    [
+     2022,
+     2.1
+    ],
+    [
+     2023,
+     2.1
+    ],
+    [
+     2024,
+     15
+    ],
+    [
+     2025,
+     15
+    ],
+    [
+     2026,
+     15
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "JL",
+     "nom": "Jaunoji Lietuva",
+     "anglais": "Young Lithuania",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "LTS",
+     "nom": "Lietuvi? Tautinink? ir Respublikon? S?junga",
+     "anglais": "Lithuanian Nationalist and Republican Union",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "LLS",
+     "nom": "Lietuvos Laisvės Sąjunga",
+     "anglais": "Lithuanian Freedom Union",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "NA",
+     "nom": "Nemuno Aušra",
+     "anglais": "Dawn of Nemunas",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "NS",
+     "nom": "Nacionalinis susivienijimas",
+     "anglais": "National Alliance",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.0054045241748763755
+  },
+  "LUX": {
+   "code": "LUX",
+   "nom": "Luxembourg",
+   "serie": [
+    [
+     1993,
+     2.7
+    ],
+    [
+     1994,
+     2.8
+    ],
+    [
+     1995,
+     2.8
+    ],
+    [
+     1996,
+     2.8
+    ],
+    [
+     1997,
+     2.8
+    ],
+    [
+     1998,
+     2.8
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     0
+    ],
+    [
+     2021,
+     0
+    ],
+    [
+     2022,
+     0
+    ],
+    [
+     2023,
+     0
+    ],
+    [
+     2024,
+     0
+    ],
+    [
+     2025,
+     0
+    ],
+    [
+     2026,
+     0
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "ADR",
+     "nom": "Alternativ Demokratesch Reformpartei",
+     "anglais": "Alternative Democratic Reform Party",
+     "depuis": 2022,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "NB",
+     "nom": "National Bewegong",
+     "anglais": "National Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.001266819786973901
+  },
+  "MLT": {
+   "code": "MLT",
+   "nom": "Malta",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     0
+    ],
+    [
+     2021,
+     0
+    ],
+    [
+     2022,
+     0
+    ],
+    [
+     2023,
+     0
+    ],
+    [
+     2024,
+     0
+    ],
+    [
+     2025,
+     0
+    ],
+    [
+     2026,
+     0
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "Imperium Europa",
+     "nom": "Imperium Europa",
+     "anglais": "Imperium Europa",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.0010644222485875327
+  },
+  "NLD": {
+   "code": "NLD",
+   "nom": "Netherlands",
+   "serie": [
+    [
+     1993,
+     0.9
+    ],
+    [
+     1994,
+     2.5
+    ],
+    [
+     1995,
+     2.5
+    ],
+    [
+     1996,
+     2.5
+    ],
+    [
+     1997,
+     2.5
+    ],
+    [
+     1998,
+     0.6
+    ],
+    [
+     1999,
+     0.6
+    ],
+    [
+     2000,
+     0.6
+    ],
+    [
+     2001,
+     0.6
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     5.9
+    ],
+    [
+     2007,
+     5.9
+    ],
+    [
+     2008,
+     5.9
+    ],
+    [
+     2009,
+     5.9
+    ],
+    [
+     2010,
+     15.5
+    ],
+    [
+     2011,
+     15.5
+    ],
+    [
+     2012,
+     10.1
+    ],
+    [
+     2013,
+     10.1
+    ],
+    [
+     2014,
+     10.1
+    ],
+    [
+     2015,
+     10.1
+    ],
+    [
+     2016,
+     10.1
+    ],
+    [
+     2017,
+     14.9
+    ],
+    [
+     2018,
+     14.9
+    ],
+    [
+     2019,
+     14.9
+    ],
+    [
+     2020,
+     14.9
+    ],
+    [
+     2021,
+     18.2
+    ],
+    [
+     2022,
+     18.2
+    ],
+    [
+     2023,
+     26.4
+    ],
+    [
+     2024,
+     26.4
+    ],
+    [
+     2025,
+     27.1
+    ],
+    [
+     2026,
+     27.1
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "CD",
+     "nom": "Centrum Democraten",
+     "anglais": "Centre Democrats",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "FVD",
+     "nom": "Forum voor Democratie",
+     "anglais": "Forum for Democracy",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "PVV",
+     "nom": "Partij voor de Vrijheid",
+     "anglais": "Party for Freedom",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "JA21",
+     "nom": "Juiste Antwoord 21",
+     "anglais": "Right Answer 21",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "BBB",
+     "nom": "BoerBurgerBeweging",
+     "anglais": "Farmer–Citizen Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.03366927445099656
+  },
+  "NOR": {
+   "code": "NOR",
+   "nom": "Norway",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     0
+    ],
+    [
+     2020,
+     0
+    ],
+    [
+     2021,
+     0
+    ],
+    [
+     2022,
+     0
+    ],
+    [
+     2023,
+     0
+    ],
+    [
+     2024,
+     0
+    ],
+    [
+     2025,
+     0
+    ],
+    [
+     2026,
+     0
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "FrP",
+     "nom": "Fremskrittspartiet",
+     "anglais": "Progress Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    }
+   ],
+   "poids": 0.010426806756363465
+  },
+  "POL": {
+   "code": "POL",
+   "nom": "Poland",
+   "serie": [
+    [
+     1993,
+     12.3
+    ],
+    [
+     1994,
+     12.3
+    ],
+    [
+     1995,
+     12.3
+    ],
+    [
+     1996,
+     12.3
+    ],
+    [
+     1997,
+     2
+    ],
+    [
+     1998,
+     2
+    ],
+    [
+     1999,
+     2
+    ],
+    [
+     2000,
+     2
+    ],
+    [
+     2001,
+     7.9
+    ],
+    [
+     2002,
+     7.9
+    ],
+    [
+     2003,
+     7.9
+    ],
+    [
+     2004,
+     7.9
+    ],
+    [
+     2005,
+     9.6
+    ],
+    [
+     2006,
+     9.6
+    ],
+    [
+     2007,
+     1.3
+    ],
+    [
+     2008,
+     1.3
+    ],
+    [
+     2009,
+     1.3
+    ],
+    [
+     2010,
+     1.3
+    ],
+    [
+     2011,
+     1.1
+    ],
+    [
+     2012,
+     1.1
+    ],
+    [
+     2013,
+     1.1
+    ],
+    [
+     2014,
+     1.1
+    ],
+    [
+     2015,
+     42.3
+    ],
+    [
+     2016,
+     42.3
+    ],
+    [
+     2017,
+     42.3
+    ],
+    [
+     2018,
+     42.3
+    ],
+    [
+     2019,
+     50.4
+    ],
+    [
+     2020,
+     50.4
+    ],
+    [
+     2021,
+     50.4
+    ],
+    [
+     2022,
+     50.4
+    ],
+    [
+     2023,
+     42.6
+    ],
+    [
+     2024,
+     42.6
+    ],
+    [
+     2025,
+     42.6
+    ],
+    [
+     2026,
+     42.6
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "KORWiN",
+     "nom": "Konfederacja Odnowy Rzeczypospolitej Wolnosc i Nadzieja",
+     "anglais": "Coalition for the Renewal of the Republic – Freedom and Hope",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "LPR",
+     "nom": "Liga Polskich Rodzin",
+     "anglais": "League of Polish Families",
+     "depuis": null,
+     "jusque": 2010,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "X",
+     "nom": "Partia X",
+     "anglais": "Party X",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PZZ",
+     "nom": "Polski Zwiazek Zachodni",
+     "anglais": "Polish Western Union",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PiS",
+     "nom": "Prawo i Sprawiedliwosc",
+     "anglais": "Law and Justice",
+     "depuis": 2005,
+     "jusque": null,
+     "limite": true,
+     "parlement": true
+    },
+    {
+     "sigle": "RN",
+     "nom": "Ruch Narodowy",
+     "anglais": "National Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "ROP",
+     "nom": "Ruch Odbudowy Polski",
+     "anglais": "Movement for the Reconstruction of Poland",
+     "depuis": null,
+     "jusque": null,
+     "limite": true,
+     "parlement": false
+    },
+    {
+     "sigle": "UPR",
+     "nom": "Unia Polityki Realnej ",
+     "anglais": "Real Politics Union ",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "ZChN",
+     "nom": "Zjednoczenie Chrzescijansko-Narodowe",
+     "anglais": "Christian National Union",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Konfederacja",
+     "nom": "Konfederacja Wolność i Niepodległość",
+     "anglais": "Confederation Freedom and Independence",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "Korona",
+     "nom": "Konfederacja Korony Polskiej",
+     "anglais": "Confederation of the Polish Crown",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "SP",
+     "nom": "Suwerenna Polska",
+     "anglais": "Sovereign Poland",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "KNP",
+     "nom": "Kongres Nowej Prawicy",
+     "anglais": "Congress of the New Right",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "NN",
+     "nom": "Nowa Nadzieja",
+     "anglais": "New Hope",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.06840936314421193
+  },
+  "PRT": {
+   "code": "PRT",
+   "nom": "Portugal",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     1.4
+    ],
+    [
+     2020,
+     1.4
+    ],
+    [
+     2021,
+     1.4
+    ],
+    [
+     2022,
+     7.4
+    ],
+    [
+     2023,
+     7.4
+    ],
+    [
+     2024,
+     18.1
+    ],
+    [
+     2025,
+     22.6
+    ],
+    [
+     2026,
+     22.6
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "Chega",
+     "nom": "Chega",
+     "anglais": "Enough",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.02001180703765048
+  },
+  "ROU": {
+   "code": "ROU",
+   "nom": "Romania",
+   "serie": [
+    [
+     1993,
+     11.6
+    ],
+    [
+     1994,
+     11.6
+    ],
+    [
+     1995,
+     11.6
+    ],
+    [
+     1996,
+     8.8
+    ],
+    [
+     1997,
+     8.8
+    ],
+    [
+     1998,
+     8.8
+    ],
+    [
+     1999,
+     8.8
+    ],
+    [
+     2000,
+     20.9
+    ],
+    [
+     2001,
+     20.9
+    ],
+    [
+     2002,
+     20.9
+    ],
+    [
+     2003,
+     20.9
+    ],
+    [
+     2004,
+     13
+    ],
+    [
+     2005,
+     13
+    ],
+    [
+     2006,
+     13
+    ],
+    [
+     2007,
+     13
+    ],
+    [
+     2008,
+     3.2
+    ],
+    [
+     2009,
+     3.2
+    ],
+    [
+     2010,
+     3.2
+    ],
+    [
+     2011,
+     3.2
+    ],
+    [
+     2012,
+     1.3
+    ],
+    [
+     2013,
+     1.3
+    ],
+    [
+     2014,
+     1.3
+    ],
+    [
+     2015,
+     1.3
+    ],
+    [
+     2016,
+     3.8
+    ],
+    [
+     2017,
+     3.8
+    ],
+    [
+     2018,
+     3.8
+    ],
+    [
+     2019,
+     3.8
+    ],
+    [
+     2020,
+     9.1
+    ],
+    [
+     2021,
+     9.1
+    ],
+    [
+     2022,
+     9.1
+    ],
+    [
+     2023,
+     9.1
+    ],
+    [
+     2024,
+     31.9
+    ],
+    [
+     2025,
+     31.9
+    ],
+    [
+     2026,
+     31.9
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "PRM",
+     "nom": "Partidul România Mare",
+     "anglais": "Greater Romania Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PRU",
+     "nom": "Partidul România Unita",
+     "anglais": "United Romania Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PUNR",
+     "nom": "Partidul Unitatii Nationale a Romanilor",
+     "anglais": "Romanian National Unity Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "AUR",
+     "nom": "Alianța pentru Unirea Românilor",
+     "anglais": "Alliance for the Union of Romanians",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "SOS",
+     "nom": "S.O.S Romǎnia",
+     "anglais": "S.O.S Romania",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "POT",
+     "nom": "Partidul Oamenilor Tineri",
+     "anglais": "Party of Young People",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "PPR",
+     "nom": "Patriotii Poporului Roman",
+     "anglais": "Romanian People's Patriots",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PNCR",
+     "nom": "Partidul Național Conservator Român",
+     "anglais": "Romanian National Conservative Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.035649593042292475
+  },
+  "SVK": {
+   "code": "SVK",
+   "nom": "Slovakia",
+   "serie": [
+    [
+     1993,
+     7.9
+    ],
+    [
+     1994,
+     5.4
+    ],
+    [
+     1995,
+     5.4
+    ],
+    [
+     1996,
+     5.4
+    ],
+    [
+     1997,
+     5.4
+    ],
+    [
+     1998,
+     9.1
+    ],
+    [
+     1999,
+     9.1
+    ],
+    [
+     2000,
+     9.1
+    ],
+    [
+     2001,
+     9.1
+    ],
+    [
+     2002,
+     7
+    ],
+    [
+     2003,
+     7
+    ],
+    [
+     2004,
+     7
+    ],
+    [
+     2005,
+     7
+    ],
+    [
+     2006,
+     11.7
+    ],
+    [
+     2007,
+     11.7
+    ],
+    [
+     2008,
+     11.7
+    ],
+    [
+     2009,
+     11.7
+    ],
+    [
+     2010,
+     6.4
+    ],
+    [
+     2011,
+     6.4
+    ],
+    [
+     2012,
+     6.1
+    ],
+    [
+     2013,
+     6.1
+    ],
+    [
+     2014,
+     6.1
+    ],
+    [
+     2015,
+     6.1
+    ],
+    [
+     2016,
+     23.3
+    ],
+    [
+     2017,
+     23.3
+    ],
+    [
+     2018,
+     23.3
+    ],
+    [
+     2019,
+     23.3
+    ],
+    [
+     2020,
+     22.3
+    ],
+    [
+     2021,
+     22.3
+    ],
+    [
+     2022,
+     22.3
+    ],
+    [
+     2023,
+     13.4
+    ],
+    [
+     2024,
+     13.4
+    ],
+    [
+     2025,
+     13.4
+    ],
+    [
+     2026,
+     13.4
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "L'SNS",
+     "nom": "Kotlebovci – Ludová Strana Naše Slovensko",
+     "anglais": "Kotlebists – People’s Party Our Slovakia",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "PSNS",
+     "nom": "Pravá Slovenská Národná Strana",
+     "anglais": "Real Slovak National Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "SNS",
+     "nom": "Slovenská Národná Strana",
+     "anglais": "Slovak National Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "SR",
+     "nom": "Sme Rodina",
+     "anglais": "We are family",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "Vlast",
+     "nom": "Vlasť",
+     "anglais": "Homeland",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "REP",
+     "nom": "Republika",
+     "anglais": "Republic",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.01014573492868338
+  },
+  "SVN": {
+   "code": "SVN",
+   "nom": "Slovenia",
+   "serie": [
+    [
+     1993,
+     24.5
+    ],
+    [
+     1994,
+     24.5
+    ],
+    [
+     1995,
+     24.5
+    ],
+    [
+     1996,
+     12.8
+    ],
+    [
+     1997,
+     12.8
+    ],
+    [
+     1998,
+     12.8
+    ],
+    [
+     1999,
+     12.8
+    ],
+    [
+     2000,
+     13.1
+    ],
+    [
+     2001,
+     13.1
+    ],
+    [
+     2002,
+     13.1
+    ],
+    [
+     2003,
+     13.1
+    ],
+    [
+     2004,
+     15.4
+    ],
+    [
+     2005,
+     15.4
+    ],
+    [
+     2006,
+     15.4
+    ],
+    [
+     2007,
+     15.4
+    ],
+    [
+     2008,
+     8.8
+    ],
+    [
+     2009,
+     8.8
+    ],
+    [
+     2010,
+     8.8
+    ],
+    [
+     2011,
+     6.7
+    ],
+    [
+     2012,
+     6.7
+    ],
+    [
+     2013,
+     6.7
+    ],
+    [
+     2014,
+     7.8
+    ],
+    [
+     2015,
+     7.8
+    ],
+    [
+     2016,
+     7.8
+    ],
+    [
+     2017,
+     7.8
+    ],
+    [
+     2018,
+     36.3
+    ],
+    [
+     2019,
+     36.3
+    ],
+    [
+     2020,
+     36.3
+    ],
+    [
+     2021,
+     36.3
+    ],
+    [
+     2022,
+     31.8
+    ],
+    [
+     2023,
+     31.8
+    ],
+    [
+     2024,
+     31.8
+    ],
+    [
+     2025,
+     31.8
+    ],
+    [
+     2026,
+     30.1
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "SDS",
+     "nom": "Slovenska Demokratska Stranka",
+     "anglais": "Slovenian Democratic Party",
+     "depuis": 2015,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "SNS",
+     "nom": "Slovenska Nacionalna Stranka",
+     "anglais": "Slovenian National Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "N.Si",
+     "nom": "Nova Slovenija – Krščanski Demokrati",
+     "anglais": "New Slovenia – Christian Democrats",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.0039807749564384045
+  },
+  "ESP": {
+   "code": "ESP",
+   "nom": "Spain",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     0
+    ],
+    [
+     2006,
+     0
+    ],
+    [
+     2007,
+     0
+    ],
+    [
+     2008,
+     0
+    ],
+    [
+     2009,
+     0
+    ],
+    [
+     2010,
+     0
+    ],
+    [
+     2011,
+     0
+    ],
+    [
+     2012,
+     0
+    ],
+    [
+     2013,
+     0
+    ],
+    [
+     2014,
+     0
+    ],
+    [
+     2015,
+     0
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0
+    ],
+    [
+     2018,
+     0
+    ],
+    [
+     2019,
+     15.1
+    ],
+    [
+     2020,
+     15.1
+    ],
+    [
+     2021,
+     15.1
+    ],
+    [
+     2022,
+     15.1
+    ],
+    [
+     2023,
+     12.4
+    ],
+    [
+     2024,
+     12.4
+    ],
+    [
+     2025,
+     12.4
+    ],
+    [
+     2026,
+     12.4
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "Vox",
+     "nom": "Vox",
+     "anglais": "Voice",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.09140558377506185
+  },
+  "SWE": {
+   "code": "SWE",
+   "nom": "Sweden",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     1.4
+    ],
+    [
+     2003,
+     1.4
+    ],
+    [
+     2004,
+     1.4
+    ],
+    [
+     2005,
+     1.4
+    ],
+    [
+     2006,
+     2.9
+    ],
+    [
+     2007,
+     2.9
+    ],
+    [
+     2008,
+     2.9
+    ],
+    [
+     2009,
+     2.9
+    ],
+    [
+     2010,
+     5.7
+    ],
+    [
+     2011,
+     5.7
+    ],
+    [
+     2012,
+     5.7
+    ],
+    [
+     2013,
+     5.7
+    ],
+    [
+     2014,
+     12.9
+    ],
+    [
+     2015,
+     12.9
+    ],
+    [
+     2016,
+     12.9
+    ],
+    [
+     2017,
+     12.9
+    ],
+    [
+     2018,
+     17.5
+    ],
+    [
+     2019,
+     17.5
+    ],
+    [
+     2020,
+     17.5
+    ],
+    [
+     2021,
+     17.5
+    ],
+    [
+     2022,
+     20.5
+    ],
+    [
+     2023,
+     20.5
+    ],
+    [
+     2024,
+     20.5
+    ],
+    [
+     2025,
+     20.5
+    ],
+    [
+     2026,
+     20.5
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "SD",
+     "nom": "Sverigedemokraterna",
+     "anglais": "Sweden Democrats",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.01977796036666429
+  },
+  "CHE": {
+   "code": "CHE",
+   "nom": "Switzerland",
+   "serie": [
+    [
+     1993,
+     17.7
+    ],
+    [
+     1994,
+     17.7
+    ],
+    [
+     1995,
+     20.2
+    ],
+    [
+     1996,
+     20.2
+    ],
+    [
+     1997,
+     20.2
+    ],
+    [
+     1998,
+     20.2
+    ],
+    [
+     1999,
+     26.5
+    ],
+    [
+     2000,
+     26.5
+    ],
+    [
+     2001,
+     26.5
+    ],
+    [
+     2002,
+     26.5
+    ],
+    [
+     2003,
+     29.4
+    ],
+    [
+     2004,
+     29.4
+    ],
+    [
+     2005,
+     29.4
+    ],
+    [
+     2006,
+     29.4
+    ],
+    [
+     2007,
+     31.3
+    ],
+    [
+     2008,
+     31.3
+    ],
+    [
+     2009,
+     31.3
+    ],
+    [
+     2010,
+     31.3
+    ],
+    [
+     2011,
+     29.1
+    ],
+    [
+     2012,
+     29.1
+    ],
+    [
+     2013,
+     29.1
+    ],
+    [
+     2014,
+     29.1
+    ],
+    [
+     2015,
+     31.9
+    ],
+    [
+     2016,
+     31.9
+    ],
+    [
+     2017,
+     31.9
+    ],
+    [
+     2018,
+     31.9
+    ],
+    [
+     2019,
+     27.3
+    ],
+    [
+     2020,
+     27.3
+    ],
+    [
+     2021,
+     27.3
+    ],
+    [
+     2022,
+     27.3
+    ],
+    [
+     2023,
+     30.3
+    ],
+    [
+     2024,
+     30.3
+    ],
+    [
+     2025,
+     30.3
+    ],
+    [
+     2026,
+     30.3
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "EDU",
+     "nom": "Eidgenössisch-Demokratische Union",
+     "anglais": "Federal Democratic Union",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "LdT",
+     "nom": "Lega dei Ticinesi",
+     "anglais": "Ticino League",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "MCG",
+     "nom": "Mouvement Citoyens Genevois",
+     "anglais": "Geneva Citizens' Movement",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    },
+    {
+     "sigle": "SD",
+     "nom": "Schweizer Demokraten",
+     "anglais": "Swiss Democrats",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "SVP",
+     "nom": "Schweizerische Volkspartei",
+     "anglais": "Swiss People's Party",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": true
+    }
+   ],
+   "poids": 0.016851177631734736
+  },
+  "GBR": {
+   "code": "GBR",
+   "nom": "United Kingdom",
+   "serie": [
+    [
+     1993,
+     0
+    ],
+    [
+     1994,
+     0
+    ],
+    [
+     1995,
+     0
+    ],
+    [
+     1996,
+     0
+    ],
+    [
+     1997,
+     0
+    ],
+    [
+     1998,
+     0
+    ],
+    [
+     1999,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2001,
+     0
+    ],
+    [
+     2002,
+     0
+    ],
+    [
+     2003,
+     0
+    ],
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     2.2
+    ],
+    [
+     2006,
+     2.2
+    ],
+    [
+     2007,
+     2.2
+    ],
+    [
+     2008,
+     2.2
+    ],
+    [
+     2009,
+     2.2
+    ],
+    [
+     2010,
+     3.1
+    ],
+    [
+     2011,
+     3.1
+    ],
+    [
+     2012,
+     3.1
+    ],
+    [
+     2013,
+     3.1
+    ],
+    [
+     2014,
+     3.1
+    ],
+    [
+     2015,
+     12.7
+    ],
+    [
+     2016,
+     12.7
+    ],
+    [
+     2017,
+     1.8
+    ],
+    [
+     2018,
+     1.8
+    ],
+    [
+     2019,
+     2
+    ],
+    [
+     2020,
+     2
+    ],
+    [
+     2021,
+     2
+    ],
+    [
+     2022,
+     2
+    ],
+    [
+     2023,
+     2
+    ],
+    [
+     2024,
+     14.3
+    ],
+    [
+     2025,
+     14.3
+    ],
+    [
+     2026,
+     14.3
+    ]
+   ],
+   "partis": [
+    {
+     "sigle": "UKIP",
+     "nom": "United Kingdom Independence Party",
+     "anglais": "United Kingdom Independence Party",
+     "depuis": 2002,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    },
+    {
+     "sigle": "BRX / Reform",
+     "nom": "Brexit Party / Reform",
+     "anglais": "Brexit Party / Reform",
+     "depuis": null,
+     "jusque": null,
+     "limite": false,
+     "parlement": false
+    }
+   ],
+   "poids": 0.12953517304428175
+  }
+ }
+}

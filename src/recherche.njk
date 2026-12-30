@@ -1,0 +1,8 @@
+---
+layout: simple.njk
+titre: Rechercher
+permalink: /recherche/
+---
+<form class="recherche" role="search" data-recherche="{{ '/pagefind/pagefind.js' | url }}"><label for="q">Un pays, un parti, une notion</label><input id="q" name="q" type="search" autocomplete="off"></form>
+<p data-etat aria-live="polite" class="petit"><noscript>La recherche demande JavaScript. Le <a href="/chapitres/">sommaire</a> et l’<a href="/pays/">atlas</a> restent accessibles sans lui.</noscript></p>
+<ol class="resultats" data-resultats></ol>

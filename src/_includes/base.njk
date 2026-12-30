@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set titrePage = (titreComplet or titre) %}
+<title>{% if page.url == "/" %}{{ site.titre }} · {{ site.sousTitre }}{% else %}{{ titrePage }} · {{ site.titre }}{% endif %}</title>
+{%- set desc = (description or constat or site.description) | typo %}
+<meta name="description" content="{{ desc }}">
+{%- set canon = site.url + (page.url | url) %}
+<link rel="canonical" href="{{ canon }}">
+<meta property="og:type" content="{{ 'article' if num else 'website' }}">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="{{ site.titre }}">
+<meta property="og:title" content="{{ titrePage or site.titre }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ canon }}">
+<meta property="og:image" content="{{ site.url + ('/assets/partage.png' | url) }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if num or pays %}<meta name="citation_title" content="{{ titrePage }}">
+<meta name="citation_author" content="{{ site.editeur }}">
+<meta name="citation_publication_date" content="{{ site.arretISO }}">
+<meta name="citation_language" content="fr">{% endif %}
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": ("ScholarlyArticle" if num else "WebPage"), "name": (titrePage or site.titre), "description": desc, "inLanguage": "fr", "url": canon, "datePublished": site.arretISO, "publisher": { "@type": "Organization", "name": site.editeur }, "isPartOf": { "@type": "WebSite", "name": site.titre, "url": site.url + ("/" | url) } } | json | safe }}</script>
+</head>
+<body class="{{ classe }}">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <a class="marque" href="/"><svg viewBox="0 0 14 28" aria-hidden="true"><path d="M0 0h14v4H0zM7 8h7v4H7zM0 16h14v4H0zM7 24h7v4H7z"/></svg>{{ site.titre }}</a>
+  <nav aria-label="Navigation principale">
+    <button class="menu" aria-expanded="false" aria-controls="liens">Menu</button>
+    <ul id="liens">
+      {%- for l in [["/chapitres/","Chapitres"],["/pays/","Atlas"],["/donnees/","Données"],["/chronologie/","Chronologie"],["/bibliographie/","Sources"],["/verifications/","Vérifications"],["/recherche/","Rechercher"]] %}
+      <li><a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% elif l[0] in page.url %} class="dans"{% endif %}>{{ l[1] }}</a></li>
+      {%- endfor %}
+    </ul>
+    <button class="theme" type="button" hidden>Thème sombre</button>
+  </nav>
+</header>
+<main id="contenu">
+{{ content | safe }}
+</main>
+<footer class="pied">
+  <div>
+    <p class="pied-titre">{{ site.titre }}</p>
+    <p>{{ site.sousTitre }}. État des connaissances arrêté au {{ site.arret }}.</p>
+  </div>
+  <ul>
+    <li><a href="/methode/">Méthode et limites</a></li>
+    <li><a href="/verifications/">Registre des vérifications</a></li>
+    <li><a href="/glossaire/">Glossaire</a></li>
+    <li><a href="/donnees/">Données à télécharger</a></li>
+    <li><a href="{{ site.depot }}/issues" rel="external">Signaler une erreur</a></li>
+  </ul>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

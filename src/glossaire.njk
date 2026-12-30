@@ -1,0 +1,7 @@
+---
+layout: simple.njk
+titre: Glossaire
+chapeau: "Vingt-sept termes. Plusieurs sont disputés ; la définition donnée est celle qu'emploie ce site."
+permalink: /glossaire/
+---
+<dl class="glossaire">{% for g in glossaire %}<div id="{{ g.terme | slug }}"><dt>{{ g.terme }}</dt><dd>{{ g.def | typo }}</dd></div>{% endfor %}</dl>
