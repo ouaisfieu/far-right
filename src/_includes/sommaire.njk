@@ -1,0 +1,5 @@
+<ol class="sommaire">
+  {%- for c in collections.chapitres %}
+  <li><a href="{{ c.url }}"><span class="n">{{ c.data.num }}</span><span class="t">{{ c.data.titre }}</span><span class="s">{{ c.data.sujet }}</span></a></li>
+  {%- endfor %}
+</ol>

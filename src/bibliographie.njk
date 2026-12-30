@@ -1,0 +1,11 @@
+---
+layout: simple.njk
+titre: Sources
+chapeau: "Toutes les références du site, classées par nature. Une source « non relue » vient des documents de départ et n'a pas été rouverte pendant la vérification."
+permalink: /bibliographie/
+---
+<p><a href="/donnees/bibliographie.bib" download>Télécharger en BibTeX</a> · <a href="/donnees/bibliographie.json" download>en JSON</a></p>
+{% for k in ["A","O","I","P","E"] %}{% set l = biblio | ou("type", k) %}
+<section class="biblio"><h2 id="type-{{ k }}">{{ typesSources[k].nom }} <small>{{ l.length }}</small></h2><p class="petit">{{ typesSources[k].desc | typo }}</p>
+<ul>{% for b in l | triNom %}<li id="{{ b.cle }}">{{ b | notice | safe }}</li>{% endfor %}</ul></section>
+{% endfor %}

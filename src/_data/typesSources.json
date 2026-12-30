@@ -1,0 +1,7 @@
+{
+  "O": { "nom": "Source officielle", "desc": "Parlements, juridictions, commissions électorales, administrations." },
+  "A": { "nom": "Recherche", "desc": "Articles évalués par les pairs, ouvrages universitaires, bases de données académiques." },
+  "I": { "nom": "Institut ou observatoire", "desc": "Rapports d'instituts, d'ONG et de centres de réflexion. Leur orientation est signalée quand elle est connue." },
+  "P": { "nom": "Presse", "desc": "Journaux, agences, médias spécialisés." },
+  "E": { "nom": "Encyclopédie collaborative", "desc": "Wikipédia. Utile pour repérer un chiffre, insuffisant pour l'établir seul." }
+}

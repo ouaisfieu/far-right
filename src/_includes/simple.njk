@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<article class="simple"{% if page.url != "/chapitres/" and page.url != "/recherche/" and page.url != "/pays/" %} data-pagefind-body{% endif %}>
+  <header class="chapitre-tete">
+    <h1>{{ titre }}</h1>
+    {% if chapeau %}<p class="constat">{{ chapeau | mdLigne | safe }}</p>{% endif %}
+  </header>
+  {{ content | safe }}
+</article>

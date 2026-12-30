@@ -1,0 +1,13 @@
+---
+permalink: /donnees/bibliographie.bib
+eleventyExcludeFromCollections: true
+---
+{% for b in biblio %}{{ "@book" if b.ouvrage else ("@article" if b.doi else "@misc") }}{{ "{" }}{{ b.cle }},
+  author = {{ "{" }}{{ b.auteur | bibAuteur | safe }}{{ "}" }},
+  title = {{ "{{" }}{{ b.titre | safe }}{{ "}}" }},
+  year = {{ "{" }}{{ b.annee }}{{ "}" }},
+  note = {{ "{" }}{{ b.dans | safe }}{{ "}" }}{% if b.doi %},
+  doi = {{ "{" }}{{ b.doi | safe }}{{ "}" }}{% endif %}{% if b.url %},
+  url = {{ "{" }}{{ b.url | safe }}{{ "}" }}{% endif %}
+}
+{% endfor %}

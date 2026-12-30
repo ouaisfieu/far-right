@@ -1,0 +1,50 @@
+---
+layout: base.njk
+classe: page-fiche
+pagination: { data: pays, size: 1, alias: p }
+permalink: "/pays/{{ p.slug }}/"
+eleventyComputed:
+  titre: "{{ p.nom }}"
+  titreComplet: "{{ p.nom }} : l'extrême droite fin 2026"
+  description: "{{ p.nom }}. {{ p.resume }}. Situation, série électorale et sources."
+---
+{%- set d = populist.pays[p.code] %}
+<article class="simple fiche" data-pagefind-body>
+  <header class="chapitre-tete">
+    <p class="rang"><a href="/pays/">Atlas</a> · {{ p.region }}</p>
+    <h1>{{ p.nom }}</h1>
+    <p class="constat">{{ p.resume | typo }}</p>
+    <p><span class="pv pv-{{ p.pouvoir }}">{{ pouvoirs[p.pouvoir] }}</span>{% if p.dispute %} <span class="marque-dispute">classement disputé</span>{% endif %}</p>
+  </header>
+  {% if d and (d.serie | maximum)[1] > 0 %}
+  {%- set m = d.serie | maximum %}{% set ech = 80 if m[1] > 40 else 40 %}{% set c = d.serie | escalier(ech) %}
+  <figure class="graphe" data-graphe='{{ d.serie | json | safe }}' data-max="{{ ech }}">
+    <figcaption>Part des voix des partis d’extrême droite aux élections nationales, 1993-2026, en %</figcaption>
+    <div class="graphe-cadre">
+      <svg viewBox="0 0 640 220" preserveAspectRatio="none" aria-hidden="true">
+        {% for g in [0.25,0.5,0.75] %}<line x1="0" x2="640" y1="{{ 220 * g }}" y2="{{ 220 * g }}" vector-effect="non-scaling-stroke"/>{% endfor %}
+        <path class="aire" d="{{ c.aire }}"/><path class="ligne" d="{{ c.ligne }}" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <ol class="axe-y" aria-hidden="true">{% for g in [1,0.75,0.5,0.25] %}<li style="bottom:{{ g * 100 }}%">{{ ech * g }}</li>{% endfor %}</ol>
+      <div class="bulle" hidden></div><div class="curseur" hidden></div>
+    </div>
+    <ol class="axe-x" aria-hidden="true"><li>1993</li><li>2004</li><li>2015</li><li>2026</li></ol>
+    <p class="petit">Dernière valeur : {{ (d.serie | dernier)[1] | fr }} %. Maximum : {{ m[1] | fr }} % ({{ m[0] }}). Le score d’un scrutin est maintenu jusqu’au suivant.</p>
+    <details><summary>Voir les valeurs</summary><div class="defile"><table><thead><tr><th scope="col">Année</th><th scope="col">Part des voix</th></tr></thead><tbody>{% for x in d.serie %}<tr><th scope="row">{{ x[0] }}</th><td>{{ x[1] | fr }}{% if x[1] !== null %} %{% endif %}</td></tr>{% endfor %}</tbody></table></div></details>
+  </figure>
+  {% endif %}
+  <div class="texte">
+    <h2 id="situation">Situation</h2>
+    {{ p.note | cite(p.nom) | safe }}
+    {% if d and d.partis.length %}
+    <h2 id="partis">Partis classés par The PopuList</h2>
+    <div class="defile"><table><thead><tr><th scope="col">Sigle</th><th scope="col">Parti</th><th scope="col">Classé à l’extrême droite</th></tr></thead><tbody>
+    {%- for q in d.partis %}<tr><th scope="row">{{ q.sigle }}</th><td>{{ q.nom }}</td><td>{% if q.depuis and q.jusque %}de {{ q.depuis }} à {{ q.jusque }}{% elif q.depuis %}depuis {{ q.depuis }}{% elif q.jusque %}jusqu’en {{ q.jusque }}{% else %}toute la période{% endif %}{% if q.limite %}, cas limite{% endif %}</td></tr>{% endfor %}
+    </tbody></table></div>
+    <p class="petit">Liste depuis 1989, partis disparus compris. « Cas limite » : les experts consultés n’étaient pas unanimes.</p>
+    {% elif not d %}
+    <p class="note">Ce pays n’est pas couvert par The PopuList. Aucune série comparable n’est publiée ici, pour éviter de rapprocher des chiffres qui ne mesurent pas la même chose.</p>
+    {% endif %}
+    {% include "citer.njk" %}
+  </div>
+</article>

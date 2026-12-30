@@ -1,0 +1,11 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for u in collections.all %}{% if u.url and ".html" not in u.url %}
+<url><loc>{{ site.url }}{{ u.url | url }}</loc><lastmod>{{ site.arretISO }}</lastmod></url>{% endif %}{% endfor %}
+{%- for p in pays %}
+<url><loc>{{ site.url }}{{ ("/pays/" + p.slug + "/") | url }}</loc><lastmod>{{ site.arretISO }}</lastmod></url>{% endfor %}
+</urlset>

@@ -1,0 +1,30 @@
+---
+layout: simple.njk
+titre: Données
+chapeau: "Les chiffres du site, leur origine, leurs règles de calcul et leurs angles morts. Tout est téléchargeable."
+permalink: /donnees/
+---
+<div class="texte">
+<h2 id="telecharger">Télécharger</h2>
+<ul>
+  <li><a href="/donnees/extreme-droite-europe-1993-2026.csv" download>Part des voix par pays et par année, CSV</a> (31 pays, 34 années)</li>
+  <li><a href="/donnees/pays.json" download>Fiches des cinquante pays, JSON</a></li>
+  <li><a href="/donnees/bibliographie.json" download>Bibliographie, JSON</a> ou <a href="/donnees/bibliographie.bib" download>BibTeX</a></li>
+</ul>
+<h2 id="populist">La série européenne</h2>
+<p>Elle provient de <a href="https://popu-list.org/" rel="external">The PopuList 4.0</a>, base universitaire publiée en mai 2026. Un parti y est classé à l’extrême droite s’il est nativiste et autoritaire, après une évaluation qualitative revue par plus de cent chercheurs.</p>
+<p>Le site additionne deux colonnes du fichier public : partis d’extrême droite populistes et non populistes. Les règles suivantes sont celles de la base.</p>
+<ul>
+  <li>Le score d’une élection nationale est maintenu chaque année jusqu’à la suivante.</li>
+  <li>La moyenne européenne est pondérée par la population de chaque pays.</li>
+  <li>Les cas limites sont exclus pour les périodes où les experts divergent. C’est pourquoi le Parti du progrès norvégien compte pour zéro.</li>
+  <li>Le classement d’un parti peut changer : le Fidesz n’est compté qu’à partir de 2010, l’AfD qu’à partir de 2015.</li>
+  <li>Les scrutins postérieurs au 1<sup>er</sup> mai 2026 ne sont pas intégrés : Chypre, Suède, Lettonie, Espagne.</li>
+</ul>
+<p>The PopuList ne précise pas de licence sur son site. Les valeurs agrégées sont reproduites ici avec attribution, à des fins d’information. Pour tout autre usage, citez et consultez la source :</p>
+<p class="citation">{{ "rooduijn2024" | source | notice | safe }}</p>
+<h2 id="calculs">Calculs propres au site</h2>
+<p><strong>Poids d’un parti dans la moyenne.</strong> Score national multiplié par la part du pays dans la population totale des 31 pays. Pour Fratelli d’Italia : 26,0 × 0,110 = 2,9 points. Pour le PiS : 35,4 × 0,068 = 2,4 points.</p>
+<h2 id="tableau">Moyenne européenne, année par année</h2>
+<div class="defile"><table><thead><tr><th scope="col">Année</th><th scope="col">Part des voix</th></tr></thead><tbody>{% for x in populist.europe %}<tr><th scope="row">{{ x[0] }}</th><td>{{ x[1] | fr }} %</td></tr>{% endfor %}</tbody></table></div>
+</div>

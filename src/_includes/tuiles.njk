@@ -1,0 +1,8 @@
+<div class="carte-tuiles" data-carte>
+  <ul>
+    {%- for p in pays %}{% if p.tuile %}{% set v = (populist.pays[p.code].serie | dernier)[1] %}
+    <li style="grid-column:{{ p.tuile[0] + 1 }};grid-row:{{ p.tuile[1] + 1 }}"><a href="/pays/{{ p.slug }}/" data-code="{{ p.code }}" class="t{{ v | palier }}"><abbr title="{{ p.nom }}">{{ p.code }}</abbr><b>{{ v | fr }}</b><span class="vh">% des voix, {{ p.nom }}</span></a></li>
+    {%- endif %}{% endfor %}
+  </ul>
+  <ol class="echelle" aria-label="Part des voix pour l'extrême droite"><li class="t0">0</li><li class="t1">moins de 5 %</li><li class="t2">5 à 10</li><li class="t3">10 à 20</li><li class="t4">20 à 30</li><li class="t5">30 % et plus</li></ol>
+</div>

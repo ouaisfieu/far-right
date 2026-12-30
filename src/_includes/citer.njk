@@ -1,0 +1,13 @@
+<section class="citer" aria-labelledby="citer">
+  <h2 id="citer">Citer cette page</h2>
+  {%- set u = site.url + (page.url | url) %}
+  <p class="citation" id="citation-texte">{{ site.editeur }} ({{ site.annee }}). «&nbsp;{{ titreComplet or titre }}&nbsp;», dans <cite>{{ site.titre }}. {{ site.sousTitre }}</cite>, version du {{ site.arret }}. {{ u }}</p>
+  <button type="button" class="bouton" data-copier="citation-texte" hidden>Copier la référence</button>
+  <details><summary>BibTeX</summary><pre id="bibtex">@misc{maregraphe-{{ (titreComplet or titre) | slug }},
+  author = {{ "{" }}{{ site.editeur }}{{ "}" }},
+  title  = {{ "{" }}{{ titreComplet or titre }}{{ "}" }},
+  year   = {{ "{" }}{{ site.annee }}{{ "}" }},
+  note   = {Marégraphe, version du {{ site.arret }}},
+  url    = {{ "{" }}{{ u }}{{ "}" }}
+}</pre></details>
+</section>

@@ -1,0 +1,16 @@
+---
+layout: simple.njk
+titre: Chronologie
+chapeau: "De 1946 à décembre 2026 : les montées, les reculs et les digues, dans l'ordre où ils se sont produits."
+permalink: /chronologie/
+---
+{%- set noms = { montee: "Montée", recul: "Recul", digue: "Digue", repere: "Repère" } %}
+<form class="filtres" data-filtres-chrono hidden>
+  {% for k, v in noms %}<label class="case"><input type="checkbox" value="{{ k }}" checked> <span class="jalon j-{{ k }}">{{ v }}</span></label>{% endfor %}
+</form>
+<p class="petit">Une « digue » est une décision juridique ou politique visant à contenir ces partis. Le mot ne dit rien de son efficacité.</p>
+<ol class="chrono">
+  {%- for e in chronologie %}
+  <li data-s="{{ e.s }}"><time>{{ e.d }}</time><div><p>{{ e.t | typo }}</p><small>{{ e.l }}</small></div><span class="jalon j-{{ e.s }}">{{ noms[e.s] }}</span></li>
+  {%- endfor %}
+</ol>

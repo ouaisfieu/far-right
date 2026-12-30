@@ -1,0 +1,8 @@
+---
+permalink: /donnees/extreme-droite-europe-1993-2026.csv
+eleventyExcludeFromCollections: true
+---
+code_iso3,pays,annee,part_des_voix_pct
+{% for p in pays %}{% if p.tuile %}{% for x in populist.pays[p.code].serie %}{{ p.code }},{{ p.nom }},{{ x[0] }},{{ x[1] }}
+{% endfor %}{% endif %}{% endfor %}{% for x in populist.europe %}EUR31,Moyenne pondérée des 31 pays,{{ x[0] }},{{ x[1] }}
+{% endfor %}

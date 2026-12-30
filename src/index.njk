@@ -1,0 +1,67 @@
+---
+layout: base.njk
+classe: page-accueil
+titre: Accueil
+---
+{%- set E = populist.europe %}
+{%- set courbe = E | aire(40) %}
+<section class="heros" data-instrument aria-labelledby="these">
+  <div class="heros-texte">
+    <h1 id="these"><span>L’extrême droite monte.</span> <span>Elle recule aussi.</span></h1>
+    <p>Un marégraphe enregistre le niveau de l’eau, à la hausse comme à la baisse. Cet atlas fait de même avec un phénomène politique mondial : quatorze chapitres, cinquante pays, des sources classées et des erreurs publiées.</p>
+    <p class="heros-liens"><a class="bouton plein" href="/chapitres/definitions/">Commencer la lecture</a> <a class="bouton" href="/pays/">Ouvrir l’atlas</a></p>
+  </div>
+  <div class="eau">
+    <div class="plan">
+    <svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path class="eau-aire" d="{{ courbe.aire }}"/><path class="eau-ligne" d="{{ courbe.ligne }}" vector-effect="non-scaling-stroke"/></svg>
+    <ol class="mire-verticale" aria-hidden="true">{% for g in [30,20,10] %}<li style="bottom:{{ g / 40 * 100 }}%">{{ g }} %</li>{% endfor %}</ol>
+    <p class="repere etiage" style="left:45.45%;bottom:15.5%"><b>2008</b> étiage, 4,4 %</p>
+    <p class="repere" style="left:66.6%;bottom:27%"><b>2015</b> 10,8 %</p>
+    <div class="flotteur" data-flotteur style="left:100%;bottom:58%"><output data-lecture><b>23,2 %</b><span>des voix en 2026</span></output></div>
+    </div>
+    <div class="commande">
+      <label for="annee-heros">Année</label>
+      <input id="annee-heros" type="range" min="1993" max="2026" value="2026" step="1" data-annee aria-describedby="note-heros">
+      <button type="button" data-lire hidden>Rejouer 1993-2026</button>
+    </div>
+  </div>
+</section>
+<p class="legende-heros" id="note-heros">Part des voix des partis d’extrême droite aux élections nationales, moyenne de 31 pays européens pondérée par la population. Source : <a href="/donnees/">The PopuList 4.0, scrutins jusqu’en mai 2026</a>.</p>
+
+<section class="bande carte-section" aria-labelledby="carte-t">
+  <div class="carte-texte">
+    <h2 id="carte-t">Trente et un pays, trente et une marées</h2>
+    <p>La moyenne cache des trajectoires opposées. Faites glisser l’année : la carte suit. Chaque tuile ouvre la fiche du pays.</p>
+    <div class="commande sur-clair"><label for="annee-carte">Année <output data-annee-texte>2026</output></label><input id="annee-carte" type="range" min="1993" max="2026" value="2026" data-annee></div>
+    <p class="petit">Chaque pays garde le score de son dernier scrutin jusqu’au suivant. Les élections de l’automne 2026 en Suède, en Lettonie et en Espagne ne sont pas encore dans la série ; les fiches en tiennent compte. La Norvège est à zéro parce que son Parti du progrès, 23,85 % en 2025, est classé cas limite.</p>
+  </div>
+  {% include "tuiles.njk" %}
+</section>
+
+<section class="bande" aria-labelledby="retenir">
+  <h2 id="retenir">Ce que l’on peut tenir pour établi</h2>
+  <div class="acquis">
+    <div><h3>La hausse est réelle et ancienne</h3><p>De 5,2 % en 1995 à 23,2 % en 2026. La marche décisive date de 2015.</p><a href="/chapitres/mesurer/">Comment on le mesure</a></div>
+    <div><h3>Elle n’est pas irréversible</h3><p>Hongrie, États-Unis, Brésil, Israël, Suède : en 2026, des reculs majeurs ont suivi ou précédé les percées.</p><a href="/chronologie/">La séquence complète</a></div>
+    <div><h3>L’imiter n’a pas fait ses preuves</h3><p>Sur plus de 350 stratégies de partis étudiées en Europe de l’Ouest, rien n’indique que reprendre ses thèmes la fasse reculer.</p><a href="/chapitres/reponses/">Ce que dit l’étude, et ce qu’elle ne dit pas</a></div>
+  </div>
+</section>
+
+<section class="bande" aria-labelledby="lire">
+  <h2 id="lire">Les quatorze chapitres</h2>
+  {% include "sommaire.njk" %}
+</section>
+
+<section class="bande registre-appel" aria-labelledby="reg">
+  <div>
+    <h2 id="reg">Les erreurs sont publiées</h2>
+    <p>Ce site part de deux synthèses. Avant publication, {{ verifications.points.length }} de leurs affirmations et de leurs lacunes ont été confrontées aux sources. Le registre dit ce qui a été corrigé, ce qui reste débattu et ce qui n’a pas pu être vérifié.</p>
+    <a class="bouton" href="/verifications/">Consulter le registre</a>
+  </div>
+  <dl>
+    {%- for cle, s in verifications.statuts %}
+    <div><dt>{{ s.nom }}</dt><dd>{{ (verifications.points | ou("s", cle)).length }}</dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+<script type="application/json" id="donnees-serie">{ "europe": {{ populist.europe | json | safe }}, "pays": { {% for c, p in populist.pays %}"{{ c }}":{{ p.serie | json | safe }}{% if not loop.last %},{% endif %}{% endfor %} } }</script>

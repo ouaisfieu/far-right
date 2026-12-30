@@ -1,0 +1,17 @@
+---
+layout: simple.njk
+titre: Registre des vérifications
+chapeau: "Ce que disaient les documents de départ, ce que disent les sources, et l'écart entre les deux."
+permalink: /verifications/
+---
+<dl class="statuts">{% for k, s in verifications.statuts %}<div><dt><span class="st st-{{ k }}">{{ s.nom }}</span> {{ (verifications.points | ou("s", k)).length }}</dt><dd>{{ s.desc | typo }}</dd></div>{% endfor %}</dl>
+<p class="petit">Vérification effectuée le {{ site.arret }}. Elle porte sur les points jugés décisifs, pas sur chaque phrase des documents.</p>
+<ol class="registre">
+{%- for k, s in verifications.statuts %}{% for v in verifications.points | ou("s", k) %}
+<li>
+  <h2>{{ v.sujet | typo }} <span class="st st-{{ k }}">{{ s.nom }}</span></h2>
+  <dl><div><dt>Document de départ</dt><dd>{{ v.avant | typo }}</dd></div><div><dt>Après vérification</dt><dd>{{ v.apres | typo }}</dd></div></dl>
+  <p class="petit">{% for c in v.src %}{% set b = c | source %}<a href="/bibliographie/#{{ c }}">{{ b.auteur | truncate(48) }}, {{ b.annee }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% if v.src.length %} · {% endif %}<a href="/chapitres/{{ v.ch }}/">Voir le chapitre</a></p>
+</li>
+{%- endfor %}{% endfor %}
+</ol>

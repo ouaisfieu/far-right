@@ -1,0 +1,23 @@
+---
+layout: simple.njk
+titre: Atlas des pays
+chapeau: "Cinquante fiches. Pour 31 pays européens, une série comparable depuis 1993 ; pour les autres, une situation décrite et sourcée, sans chiffre forcé."
+permalink: /pays/
+---
+{% include "tuiles.njk" %}
+<p class="petit">Dernier score connu dans The PopuList 4.0, en pourcentage des voix. Les cas limites sont exclus ou inclus selon les règles de la base, rappelées sur la page <a href="/donnees/">Données</a>.</p>
+<h2>Toutes les fiches</h2>
+<form class="filtres" data-filtres hidden>
+  <label>Région <select data-filtre="region"><option value="">Toutes</option>{% for r in ["Europe","Amériques","Asie et Océanie","Moyen-Orient","Afrique"] %}<option>{{ r }}</option>{% endfor %}</select></label>
+  <label>Situation <select data-filtre="pouvoir"><option value="">Toutes</option>{% for k, v in pouvoirs %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>
+  <label class="case"><input type="checkbox" data-filtre="dispute" value="oui"> Classement disputé</label>
+  <output data-compte aria-live="polite"></output>
+</form>
+<div class="defile"><table class="table-pays">
+  <thead><tr><th scope="col">Pays</th><th scope="col">Situation fin 2026</th><th scope="col">Exécutif national</th></tr></thead>
+  <tbody>
+  {%- for p in pays | triNom %}
+  <tr data-region="{{ p.region }}" data-pouvoir="{{ p.pouvoir }}" data-dispute="{{ 'oui' if p.dispute else 'non' }}"><th scope="row"><a href="/pays/{{ p.slug }}/">{{ p.nom }}</a></th><td>{{ p.resume | typo }}{% if p.dispute %} <span class="marque-dispute">classement disputé</span>{% endif %}</td><td><span class="pv pv-{{ p.pouvoir }}">{{ pouvoirs[p.pouvoir] }}</span></td></tr>
+  {%- endfor %}
+  </tbody>
+</table></div>
